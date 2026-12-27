@@ -45,7 +45,7 @@ paper/     paper drafts and presentations
 ```
 
 ## Files in this repository
-- Base paper: `Huang_UniShield_An_Adaptive_Multi-Agent_Framework_for_Unified_Forgery_Image_Detection_CVPRF_2026_paper.pdf`
-- Supplement: `Huang_UniShield_An_Adaptive_CVPRF_2026_supplemental.pdf`
+- Base paper: `paper/Huang_UniShield_An_Adaptive_Multi-Agent_Framework_for_Unified_Forgery_Image_Detection_CVPRF_2026_paper.pdf`
+- Supplement: `paper/Huang_UniShield_An_Adaptive_CVPRF_2026_supplemental.pdf`
 - Presentation notes: `presentation/README.md` (Sohaib Week 0 IML-ViT + FakeShield 2-page workflow)
 - Supervisor notebooks: to be added later.
